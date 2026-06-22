@@ -1,22 +1,24 @@
 
 const mockStudentDb = [
-    {
-        id: Date.now(),
-        firstName:"Jejy",
-        lastName: "Borres",
-        email: "jejy.borres@kyut.com"
-    },
-    {
-        id: Date.now(),
-        firstName: "Harry",
-        lastName: "Potter",
-        email: "harry.potter@kyut.com"  
-    }
+    // {
+    //     id: Date.now(),
+    //     firstName: "Jejy",
+    //     lastName: "Borres",
+    //     email: "jejy.borres@kyut.com"
+    // },
+    // {
+    //     id: Date.now() + 1,
+    //     firstName: "Harry",
+    //     lastName: "Potter",
+    //     email: "harry.potter@kyut.com"
+    // }
 ];
 
 export function getStudentsAPI() {
     return mockStudentDb;
 }
+
+
 
 export function addStudentAPI(newStudentData) {
     const savedStudent = {
@@ -24,24 +26,27 @@ export function addStudentAPI(newStudentData) {
         firstName: newStudentData.firstName,
         lastName: newStudentData.lastName,
         email: newStudentData.email
-    }
+    };
+
     mockStudentDb.push(savedStudent);
     return savedStudent;
 }
 
-console.log("Initial student list:",
-     mockStudentDb);
+// console.log("Initial student list:",
+//      mockStudentDb);
 
 
-const newStudent = addStudentAPI({
-  firstName: "Luna",
-  lastName: "Lovegood",
-  email: "luna.lovegood@kyut.com"
-});
+// const newStudent = addStudentAPI({
+//   firstName: "Luna",
+//   lastName: "Lovegood",
+//   email: "luna.lovegood@kyut.com"
+// });
 
-console.log("New student added:", newStudent);
+// console.log("New student added:", newStudent);
 
 
 
-console.log("Updated student list:", 
-    mockStudentDb);
+// console.log("Updated student list:", 
+//     mockStudentDb);
+
+
